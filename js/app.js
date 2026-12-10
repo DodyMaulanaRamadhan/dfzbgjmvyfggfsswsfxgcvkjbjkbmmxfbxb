@@ -180,6 +180,17 @@
     next.addEventListener('click', function () { step(1); });
     prev.addEventListener('click', function () { step(-1); });
 
+    // Pengguna keyboard dapat menggulir galeri saat area track difokuskan.
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        step(1);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        step(-1);
+      }
+    });
+
     if (wrapper) {
       wrapper.addEventListener('mouseenter', stop);
       wrapper.addEventListener('mouseleave', start);

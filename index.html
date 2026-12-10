@@ -433,7 +433,7 @@
             <div class="carousel-wrapper reveal fade-up">
                 <button class="carousel-btn prev" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
 
-                <div class="carousel-track" id="galleryTrack">
+                <div class="carousel-track" id="galleryTrack" role="region" aria-label="Galeri pelanggan" tabindex="0" aria-describedby="galleryKeyboardHelp">
                     <div class="gallery-item"><img src="img/test1.webp" width="280" height="373" loading="lazy" alt="Pelanggan Rental Mobil Medan" decoding="async"><div class="gallery-overlay"></div></div>
                     <div class="gallery-item"><img src="img/test2.webp" width="280" height="373" loading="lazy" alt="Foto Pelanggan Sewa Mobil" decoding="async"><div class="gallery-overlay"></div></div>
                     <div class="gallery-item"><img src="img/test3.webp" width="280" height="373" loading="lazy" alt="Pelanggan Rental Avanza" decoding="async"><div class="gallery-overlay"></div></div>
@@ -441,6 +441,8 @@
                     <div class="gallery-item"><img src="img/test5.webp" width="280" height="373" loading="lazy" alt="Sewa Mobil Bandara - Sewa Mobil Medan Tan's Rent Car" decoding="async"><div class="gallery-overlay"></div></div>
                     <div class="gallery-item"><img src="img/test6.webp" width="280" height="373" loading="lazy" alt="Trip Danau Toba - Sewa Mobil Medan Tan's Rent Car" decoding="async"><div class="gallery-overlay"></div></div>
                 </div>
+
+                <span id="galleryKeyboardHelp" class="visually-hidden">Tekan tombol panah kiri atau kanan untuk menggulir gambar.</span>
 
                 <button class="carousel-btn next" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
             </div>
